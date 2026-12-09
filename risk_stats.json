@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "computed_mode": "recomputed",
-  "generated_at": "2026-12-08T07:31:35Z",
-  "data_as_of": "2026-12-08",
+  "generated_at": "2026-12-09T06:35:49Z",
+  "data_as_of": "2026-12-09",
   "disclaimer_safe_sentences": {
     "ko": [
       "과거 기록은 미래 손실 한도가 아닙니다.",
@@ -22,7 +22,7 @@
         "ko": "CNN Fear and Greed Index 7개 세부 지표 종합 점수",
         "en": "CNN Fear and Greed Index composite of 7 indicators"
       },
-      "observation_period": "2020-09-01 ~ 2026-12-07",
+      "observation_period": "2020-09-01 ~ 2026-12-08",
       "horizons": {
         "5d": {
           "horizon_days": 5,
@@ -37,15 +37,15 @@
               "events_non_overlap": 38,
               "is_sufficient": true,
               "tier_stat": 1.5489,
-              "diff_baseline": 0.6347,
-              "ci95_low": 0.4263,
-              "ci95_high": 0.8959,
+              "diff_baseline": 0.6348,
+              "ci95_low": 0.4234,
+              "ci95_high": 0.8892,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2025-04-04",
                 "score_at_time": 19.6,
                 "drop_pct": -5.97,
-                "observation_period": "2020-09-01 ~ 2026-12-07",
+                "observation_period": "2020-09-01 ~ 2026-12-08",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -54,19 +54,19 @@
               "tier_index": 1,
               "tier_key": "fear",
               "tier_name_ko": "공포(20-40)",
-              "sample_days": 437,
+              "sample_days": 438,
               "events_non_overlap": 116,
               "is_sufficient": true,
-              "tier_stat": 0.9895,
-              "diff_baseline": 0.0754,
-              "ci95_low": 0.0097,
-              "ci95_high": 0.1463,
+              "tier_stat": 0.9891,
+              "diff_baseline": 0.075,
+              "ci95_low": 0.0105,
+              "ci95_high": 0.1465,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2025-04-04",
                 "score_at_time": 22.6,
                 "drop_pct": -5.97,
-                "observation_period": "2020-09-01 ~ 2026-12-07",
+                "observation_period": "2020-09-01 ~ 2026-12-08",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -79,15 +79,15 @@
               "events_non_overlap": 154,
               "is_sufficient": true,
               "tier_stat": 0.8563,
-              "diff_baseline": -0.0578,
-              "ci95_low": -0.1183,
-              "ci95_high": -0.0032,
+              "diff_baseline": -0.0577,
+              "ci95_low": -0.1194,
+              "ci95_high": -0.0015,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2022-09-13",
                 "score_at_time": 43.8,
                 "drop_pct": -4.32,
-                "observation_period": "2020-09-01 ~ 2026-12-07",
+                "observation_period": "2020-09-01 ~ 2026-12-08",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -101,14 +101,14 @@
               "is_sufficient": true,
               "tier_stat": 0.7293,
               "diff_baseline": -0.1848,
-              "ci95_low": -0.2509,
-              "ci95_high": -0.1189,
+              "ci95_low": -0.2527,
+              "ci95_high": -0.1187,
               "is_meaningful": true,
               "largest_single_day_drop": {
                 "date": "2022-08-26",
                 "score_at_time": 60.3,
                 "drop_pct": -3.37,
-                "observation_period": "2020-09-01 ~ 2026-12-07",
+                "observation_period": "2020-09-01 ~ 2026-12-08",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -122,8 +122,8 @@
               "is_sufficient": false,
               "tier_stat": 0.6344,
               "diff_baseline": -0.2797,
-              "ci95_low": -0.4014,
-              "ci95_high": -0.1518,
+              "ci95_low": -0.4022,
+              "ci95_high": -0.1506,
               "is_meaningful": false,
               "largest_single_day_drop": null
             }
@@ -132,19 +132,19 @@
         "21d": {
           "horizon_days": 21,
           "is_calendar_days": false,
-          "baseline_stat": 0.9635,
+          "baseline_stat": 0.964,
           "tiers": [
             {
               "tier_index": 0,
               "tier_key": "extreme_fear",
               "tier_name_ko": "극심한 공포(0-20)",
-              "sample_days": 121,
+              "sample_days": 122,
               "events_non_overlap": 17,
               "is_sufficient": false,
-              "tier_stat": 1.4087,
-              "diff_baseline": 0.4451,
-              "ci95_low": 0.1972,
-              "ci95_high": 0.6842,
+              "tier_stat": 1.4113,
+              "diff_baseline": 0.4473,
+              "ci95_low": 0.2009,
+              "ci95_high": 0.6758,
               "is_meaningful": false,
               "largest_single_day_drop": null
             },
@@ -156,15 +156,15 @@
               "events_non_overlap": 39,
               "is_sufficient": true,
               "tier_stat": 1.0307,
-              "diff_baseline": 0.0672,
-              "ci95_low": -0.0281,
-              "ci95_high": 0.1759,
+              "diff_baseline": 0.0667,
+              "ci95_low": -0.0293,
+              "ci95_high": 0.1772,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2025-04-04",
                 "score_at_time": 22.6,
                 "drop_pct": -5.97,
-                "observation_period": "2020-09-01 ~ 2026-12-07",
+                "observation_period": "2020-09-01 ~ 2026-12-08",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -177,15 +177,15 @@
               "events_non_overlap": 50,
               "is_sufficient": true,
               "tier_stat": 0.9266,
-              "diff_baseline": -0.037,
-              "ci95_low": -0.1145,
-              "ci95_high": 0.0381,
+              "diff_baseline": -0.0375,
+              "ci95_low": -0.1138,
+              "ci95_high": 0.0367,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2026-11-05",
                 "score_at_time": 45.6,
                 "drop_pct": -4.36,
-                "observation_period": "2020-09-01 ~ 2026-12-07",
+                "observation_period": "2020-09-01 ~ 2026-12-08",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -198,15 +198,15 @@
               "events_non_overlap": 33,
               "is_sufficient": true,
               "tier_stat": 0.826,
-              "diff_baseline": -0.1375,
-              "ci95_low": -0.2263,
-              "ci95_high": -0.0409,
+              "diff_baseline": -0.138,
+              "ci95_low": -0.228,
+              "ci95_high": -0.0394,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2022-09-13",
                 "score_at_time": 60.3,
                 "drop_pct": -4.32,
-                "observation_period": "2020-09-01 ~ 2026-12-07",
+                "observation_period": "2020-09-01 ~ 2026-12-08",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -219,9 +219,9 @@
               "events_non_overlap": 4,
               "is_sufficient": false,
               "tier_stat": 0.6486,
-              "diff_baseline": -0.315,
-              "ci95_low": -0.4076,
-              "ci95_high": -0.1636,
+              "diff_baseline": -0.3155,
+              "ci95_low": -0.4117,
+              "ci95_high": -0.1766,
               "is_meaningful": false,
               "largest_single_day_drop": null
             }
@@ -237,7 +237,7 @@
         "ko": "Alternative.me Crypto Fear and Greed Index",
         "en": "Alternative.me Crypto Fear and Greed Index"
       },
-      "observation_period": "2018-02-01 ~ 2026-12-08",
+      "observation_period": "2018-02-01 ~ 2026-12-09",
       "horizons": {
         "5d": {
           "horizon_days": 5,
@@ -251,8 +251,8 @@
               "sample_days": 368,
               "events_non_overlap": 96,
               "is_sufficient": true,
-              "tier_stat": 3.4212,
-              "diff_baseline": 0.6912,
+              "tier_stat": 3.4213,
+              "diff_baseline": 0.6913,
               "ci95_low": 0.3188,
               "ci95_high": 1.0324,
               "is_meaningful": true,
@@ -260,7 +260,7 @@
                 "date": "2020-03-12",
                 "score_at_time": 16.0,
                 "drop_pct": -37.17,
-                "observation_period": "2018-02-01 ~ 2026-12-08",
+                "observation_period": "2018-02-01 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -281,7 +281,7 @@
                 "date": "2020-03-12",
                 "score_at_time": 33.0,
                 "drop_pct": -37.17,
-                "observation_period": "2018-02-01 ~ 2026-12-08",
+                "observation_period": "2018-02-01 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -302,7 +302,7 @@
                 "date": "2018-02-05",
                 "score_at_time": 40.0,
                 "drop_pct": -15.97,
-                "observation_period": "2018-02-01 ~ 2026-12-08",
+                "observation_period": "2018-02-01 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -323,7 +323,7 @@
                 "date": "2021-05-12",
                 "score_at_time": 72.0,
                 "drop_pct": -13.32,
-                "observation_period": "2018-02-01 ~ 2026-12-08",
+                "observation_period": "2018-02-01 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -344,7 +344,7 @@
                 "date": "2019-06-27",
                 "score_at_time": 87.0,
                 "drop_pct": -14.09,
-                "observation_period": "2018-02-01 ~ 2026-12-08",
+                "observation_period": "2018-02-01 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -372,7 +372,7 @@
                 "date": "2020-03-12",
                 "score_at_time": 16.0,
                 "drop_pct": -37.17,
-                "observation_period": "2018-02-01 ~ 2026-12-08",
+                "observation_period": "2018-02-01 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -393,7 +393,7 @@
                 "date": "2020-03-12",
                 "score_at_time": 33.0,
                 "drop_pct": -37.17,
-                "observation_period": "2018-02-01 ~ 2026-12-08",
+                "observation_period": "2018-02-01 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -414,7 +414,7 @@
                 "date": "2020-03-12",
                 "score_at_time": 41.0,
                 "drop_pct": -37.17,
-                "observation_period": "2018-02-01 ~ 2026-12-08",
+                "observation_period": "2018-02-01 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -435,7 +435,7 @@
                 "date": "2026-02-05",
                 "score_at_time": 61.0,
                 "drop_pct": -14.13,
-                "observation_period": "2018-02-01 ~ 2026-12-08",
+                "observation_period": "2018-02-01 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -466,12 +466,12 @@
         "ko": "Yahoo ^VXN 10년 종가에 앱 252일 롤링 공식 적용",
         "en": "Yahoo ^VXN 10-year close with app 252-day rolling formula"
       },
-      "observation_period": "2017-12-07 ~ 2026-12-07",
+      "observation_period": "2017-12-08 ~ 2026-12-08",
       "horizons": {
         "5d": {
           "horizon_days": 5,
           "is_calendar_days": false,
-          "baseline_stat": 1.2922,
+          "baseline_stat": 1.2926,
           "tiers": [
             {
               "tier_index": 0,
@@ -481,15 +481,15 @@
               "events_non_overlap": 32,
               "is_sufficient": true,
               "tier_stat": 2.9825,
-              "diff_baseline": 1.6903,
-              "ci95_low": 1.1764,
-              "ci95_high": 2.3318,
+              "diff_baseline": 1.6898,
+              "ci95_low": 1.1785,
+              "ci95_high": 2.3428,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2020-03-16",
                 "score_at_time": 0.0,
                 "drop_pct": -12.19,
-                "observation_period": "2017-12-07 ~ 2026-12-07",
+                "observation_period": "2017-12-08 ~ 2026-12-08",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -498,19 +498,19 @@
               "tier_index": 1,
               "tier_key": "fear",
               "tier_name_ko": "공포(20-40)",
-              "sample_days": 209,
-              "events_non_overlap": 74,
+              "sample_days": 208,
+              "events_non_overlap": 73,
               "is_sufficient": true,
-              "tier_stat": 1.9767,
-              "diff_baseline": 0.6845,
-              "ci95_low": 0.5338,
-              "ci95_high": 0.8758,
+              "tier_stat": 1.9834,
+              "diff_baseline": 0.6908,
+              "ci95_low": 0.5329,
+              "ci95_high": 0.8736,
               "is_meaningful": true,
               "largest_single_day_drop": {
                 "date": "2020-03-12",
                 "score_at_time": 32.9,
                 "drop_pct": -9.27,
-                "observation_period": "2017-12-07 ~ 2026-12-07",
+                "observation_period": "2017-12-08 ~ 2026-12-08",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -519,19 +519,19 @@
               "tier_index": 2,
               "tier_key": "neutral",
               "tier_name_ko": "보통(40-60)",
-              "sample_days": 328,
+              "sample_days": 329,
               "events_non_overlap": 111,
               "is_sufficient": true,
-              "tier_stat": 1.6061,
-              "diff_baseline": 0.3139,
-              "ci95_low": 0.1813,
-              "ci95_high": 0.4519,
+              "tier_stat": 1.6059,
+              "diff_baseline": 0.3132,
+              "ci95_low": 0.184,
+              "ci95_high": 0.4522,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2026-11-05",
                 "score_at_time": 51.2,
                 "drop_pct": -6.36,
-                "observation_period": "2017-12-07 ~ 2026-12-07",
+                "observation_period": "2017-12-08 ~ 2026-12-08",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -544,15 +544,15 @@
               "events_non_overlap": 204,
               "is_sufficient": true,
               "tier_stat": 1.1574,
-              "diff_baseline": -0.1349,
-              "ci95_low": -0.215,
-              "ci95_high": -0.0588,
+              "diff_baseline": -0.1353,
+              "ci95_low": -0.2153,
+              "ci95_high": -0.059,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2025-04-03",
                 "score_at_time": 60.7,
                 "drop_pct": -5.41,
-                "observation_period": "2017-12-07 ~ 2026-12-07",
+                "observation_period": "2017-12-08 ~ 2026-12-08",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -565,15 +565,15 @@
               "events_non_overlap": 201,
               "is_sufficient": true,
               "tier_stat": 0.9068,
-              "diff_baseline": -0.3855,
-              "ci95_low": -0.4689,
-              "ci95_high": -0.31,
+              "diff_baseline": -0.3859,
+              "ci95_low": -0.4679,
+              "ci95_high": -0.3092,
               "is_meaningful": true,
               "largest_single_day_drop": {
                 "date": "2020-06-11",
                 "score_at_time": 80.7,
                 "drop_pct": -5.01,
-                "observation_period": "2017-12-07 ~ 2026-12-07",
+                "observation_period": "2017-12-08 ~ 2026-12-08",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -583,19 +583,19 @@
         "21d": {
           "horizon_days": 21,
           "is_calendar_days": false,
-          "baseline_stat": 1.3606,
+          "baseline_stat": 1.3615,
           "tiers": [
             {
               "tier_index": 0,
               "tier_key": "extreme_fear",
               "tier_name_ko": "극심한 공포(0-20)",
-              "sample_days": 105,
+              "sample_days": 106,
               "events_non_overlap": 15,
               "is_sufficient": false,
-              "tier_stat": 2.4817,
-              "diff_baseline": 1.121,
-              "ci95_low": 0.5538,
-              "ci95_high": 1.8253,
+              "tier_stat": 2.4829,
+              "diff_baseline": 1.1214,
+              "ci95_low": 0.5514,
+              "ci95_high": 1.8307,
               "is_meaningful": false,
               "largest_single_day_drop": null
             },
@@ -603,19 +603,19 @@
               "tier_index": 1,
               "tier_key": "fear",
               "tier_name_ko": "공포(20-40)",
-              "sample_days": 203,
-              "events_non_overlap": 28,
+              "sample_days": 202,
+              "events_non_overlap": 27,
               "is_sufficient": true,
-              "tier_stat": 1.995,
-              "diff_baseline": 0.6344,
-              "ci95_low": 0.4733,
-              "ci95_high": 0.8384,
+              "tier_stat": 2.0018,
+              "diff_baseline": 0.6402,
+              "ci95_low": 0.4746,
+              "ci95_high": 0.8399,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2020-03-16",
                 "score_at_time": 32.9,
                 "drop_pct": -12.19,
-                "observation_period": "2017-12-07 ~ 2026-12-07",
+                "observation_period": "2017-12-08 ~ 2026-12-08",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -628,15 +628,15 @@
               "events_non_overlap": 46,
               "is_sufficient": true,
               "tier_stat": 1.6801,
-              "diff_baseline": 0.3194,
-              "ci95_low": 0.1599,
-              "ci95_high": 0.4812,
+              "diff_baseline": 0.3185,
+              "ci95_low": 0.16,
+              "ci95_high": 0.4836,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2020-03-16",
                 "score_at_time": 53.4,
                 "drop_pct": -12.19,
-                "observation_period": "2017-12-07 ~ 2026-12-07",
+                "observation_period": "2017-12-08 ~ 2026-12-08",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -649,15 +649,15 @@
               "events_non_overlap": 68,
               "is_sufficient": true,
               "tier_stat": 1.2963,
-              "diff_baseline": -0.0644,
-              "ci95_low": -0.1606,
-              "ci95_high": 0.0445,
+              "diff_baseline": -0.0653,
+              "ci95_low": -0.1602,
+              "ci95_high": 0.0435,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2020-03-16",
                 "score_at_time": 66.3,
                 "drop_pct": -12.19,
-                "observation_period": "2017-12-07 ~ 2026-12-07",
+                "observation_period": "2017-12-08 ~ 2026-12-08",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -670,15 +670,15 @@
               "events_non_overlap": 59,
               "is_sufficient": true,
               "tier_stat": 1.0075,
-              "diff_baseline": -0.3532,
-              "ci95_low": -0.4802,
-              "ci95_high": -0.23,
+              "diff_baseline": -0.354,
+              "ci95_low": -0.4807,
+              "ci95_high": -0.2322,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2020-09-03",
                 "score_at_time": 80.5,
                 "drop_pct": -5.23,
-                "observation_period": "2017-12-07 ~ 2026-12-07",
+                "observation_period": "2017-12-08 ~ 2026-12-08",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -695,12 +695,12 @@
         "ko": "Yahoo ^INDIAVIX 10년 종가에 앱 252일 롤링 공식 적용",
         "en": "Yahoo ^INDIAVIX 10-year close with app 252-day rolling formula"
       },
-      "observation_period": "2017-12-11 ~ 2026-12-08",
+      "observation_period": "2017-12-12 ~ 2026-12-09",
       "horizons": {
         "5d": {
           "horizon_days": 5,
           "is_calendar_days": false,
-          "baseline_stat": 0.8435,
+          "baseline_stat": 0.8434,
           "tiers": [
             {
               "tier_index": 0,
@@ -710,15 +710,15 @@
               "events_non_overlap": 35,
               "is_sufficient": true,
               "tier_stat": 1.7534,
-              "diff_baseline": 0.9099,
-              "ci95_low": 0.3951,
-              "ci95_high": 1.5348,
+              "diff_baseline": 0.91,
+              "ci95_low": 0.4062,
+              "ci95_high": 1.5328,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2020-03-23",
                 "score_at_time": 0.0,
                 "drop_pct": -12.98,
-                "observation_period": "2017-12-11 ~ 2026-12-08",
+                "observation_period": "2017-12-12 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -731,15 +731,15 @@
               "events_non_overlap": 51,
               "is_sufficient": true,
               "tier_stat": 1.0892,
-              "diff_baseline": 0.2457,
-              "ci95_low": 0.0706,
-              "ci95_high": 0.4756,
+              "diff_baseline": 0.2458,
+              "ci95_low": 0.0756,
+              "ci95_high": 0.4819,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2020-03-12",
                 "score_at_time": 29.8,
                 "drop_pct": -8.3,
-                "observation_period": "2017-12-11 ~ 2026-12-08",
+                "observation_period": "2017-12-12 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -748,19 +748,19 @@
               "tier_index": 2,
               "tier_key": "neutral",
               "tier_name_ko": "보통(40-60)",
-              "sample_days": 277,
-              "events_non_overlap": 90,
+              "sample_days": 276,
+              "events_non_overlap": 89,
               "is_sufficient": true,
-              "tier_stat": 0.9053,
-              "diff_baseline": 0.0618,
-              "ci95_low": -0.0365,
-              "ci95_high": 0.164,
+              "tier_stat": 0.9068,
+              "diff_baseline": 0.0634,
+              "ci95_low": -0.0339,
+              "ci95_high": 0.1617,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2022-02-24",
                 "score_at_time": 46.0,
                 "drop_pct": -4.78,
-                "observation_period": "2017-12-11 ~ 2026-12-08",
+                "observation_period": "2017-12-12 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -769,19 +769,19 @@
               "tier_index": 3,
               "tier_key": "greed",
               "tier_name_ko": "탐욕(60-80)",
-              "sample_days": 732,
+              "sample_days": 733,
               "events_non_overlap": 192,
               "is_sufficient": true,
-              "tier_stat": 0.8046,
-              "diff_baseline": -0.0389,
-              "ci95_low": -0.1063,
-              "ci95_high": 0.0194,
+              "tier_stat": 0.804,
+              "diff_baseline": -0.0394,
+              "ci95_low": -0.1072,
+              "ci95_high": 0.0189,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2020-05-04",
                 "score_at_time": 68.1,
                 "drop_pct": -5.74,
-                "observation_period": "2017-12-11 ~ 2026-12-08",
+                "observation_period": "2017-12-12 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -795,14 +795,14 @@
               "is_sufficient": true,
               "tier_stat": 0.6945,
               "diff_baseline": -0.149,
-              "ci95_low": -0.2112,
-              "ci95_high": -0.0943,
+              "ci95_low": -0.2131,
+              "ci95_high": -0.0944,
               "is_meaningful": true,
               "largest_single_day_drop": {
                 "date": "2021-02-26",
                 "score_at_time": 84.9,
                 "drop_pct": -3.76,
-                "observation_period": "2017-12-11 ~ 2026-12-08",
+                "observation_period": "2017-12-12 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -812,7 +812,7 @@
         "21d": {
           "horizon_days": 21,
           "is_calendar_days": false,
-          "baseline_stat": 0.9115,
+          "baseline_stat": 0.9118,
           "tiers": [
             {
               "tier_index": 0,
@@ -822,9 +822,9 @@
               "events_non_overlap": 13,
               "is_sufficient": false,
               "tier_stat": 1.5963,
-              "diff_baseline": 0.6848,
-              "ci95_low": 0.2036,
-              "ci95_high": 1.3992,
+              "diff_baseline": 0.6845,
+              "ci95_low": 0.1956,
+              "ci95_high": 1.3964,
               "is_meaningful": false,
               "largest_single_day_drop": null
             },
@@ -836,15 +836,15 @@
               "events_non_overlap": 24,
               "is_sufficient": true,
               "tier_stat": 1.1328,
-              "diff_baseline": 0.2213,
-              "ci95_low": 0.0585,
-              "ci95_high": 0.5194,
+              "diff_baseline": 0.221,
+              "ci95_low": 0.0615,
+              "ci95_high": 0.5256,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2020-03-23",
                 "score_at_time": 29.8,
                 "drop_pct": -12.98,
-                "observation_period": "2017-12-11 ~ 2026-12-08",
+                "observation_period": "2017-12-12 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -853,19 +853,19 @@
               "tier_index": 2,
               "tier_key": "neutral",
               "tier_name_ko": "보통(40-60)",
-              "sample_days": 270,
+              "sample_days": 269,
               "events_non_overlap": 35,
               "is_sufficient": true,
-              "tier_stat": 0.9606,
-              "diff_baseline": 0.049,
-              "ci95_low": -0.0718,
-              "ci95_high": 0.1942,
+              "tier_stat": 0.9625,
+              "diff_baseline": 0.0508,
+              "ci95_low": -0.0715,
+              "ci95_high": 0.1943,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2020-03-23",
                 "score_at_time": 57.4,
                 "drop_pct": -12.98,
-                "observation_period": "2017-12-11 ~ 2026-12-08",
+                "observation_period": "2017-12-12 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -874,19 +874,19 @@
               "tier_index": 3,
               "tier_key": "greed",
               "tier_name_ko": "탐욕(60-80)",
-              "sample_days": 723,
+              "sample_days": 724,
               "events_non_overlap": 65,
               "is_sufficient": true,
-              "tier_stat": 0.9125,
-              "diff_baseline": 0.001,
-              "ci95_low": -0.0815,
-              "ci95_high": 0.0725,
+              "tier_stat": 0.9126,
+              "diff_baseline": 0.0008,
+              "ci95_low": -0.0823,
+              "ci95_high": 0.0736,
               "is_meaningful": false,
               "largest_single_day_drop": {
                 "date": "2020-03-23",
                 "score_at_time": 60.1,
                 "drop_pct": -12.98,
-                "observation_period": "2017-12-11 ~ 2026-12-08",
+                "observation_period": "2017-12-12 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
@@ -899,15 +899,15 @@
               "events_non_overlap": 60,
               "is_sufficient": true,
               "tier_stat": 0.7694,
-              "diff_baseline": -0.1422,
+              "diff_baseline": -0.1424,
               "ci95_low": -0.2378,
-              "ci95_high": -0.0621,
+              "ci95_high": -0.0625,
               "is_meaningful": true,
               "largest_single_day_drop": {
                 "date": "2020-03-23",
                 "score_at_time": 82.5,
                 "drop_pct": -12.98,
-                "observation_period": "2017-12-11 ~ 2026-12-08",
+                "observation_period": "2017-12-12 ~ 2026-12-09",
                 "metric_label_ko": "일간 종가 하락률",
                 "metric_label_en": "Single-day close-to-close drop"
               }
